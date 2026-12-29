@@ -1,0 +1,12 @@
+- insert:
+    - id: dual-model-orchestrator
+      name: '@interrice/dsh-dual-model-orchestrator'
+      config:
+        enabled: false
+        commanderProvider: ''
+        commanderModel: ''
+        workerProvider: ''
+        workerModel: ''
+        maxReviewRounds: 2
+        reviewStrictness: standard
+        executionMode: automatic

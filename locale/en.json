@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Dual-model workflow",
+    "description": "Per-session commander and worker selection with strict commander model lock and independent configuration across conversations.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "双模型协作",
+    "description": "每个会话独立配置高级主导模型与高性价比执行模型，互不影响；开启后本会话严格锁定主导模型并委派 subagent 执行。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
